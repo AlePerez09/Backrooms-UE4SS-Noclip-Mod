@@ -1,4 +1,4 @@
-# Backrooms-UE4SS-Noclip-Mod-UE-5.7-
+# Backrooms-UE4SS-Noclip-Mod
 
 A noclip / fly mod for Backrooms: Escape Together (Unreal Engine 5.7), built on
 [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS). Includes a custom
