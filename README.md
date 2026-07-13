@@ -11,7 +11,7 @@ working on UE 5.7, which the standard builds don't support.
 - **F2** – ascend
 - **F3** – descend
 
-## Install
+## Install/Setup
 
 1. Install the **experimental** UE4SS build into the game's
    `...\BET\Binaries\Win64\` folder.
@@ -27,7 +27,7 @@ working on UE 5.7, which the standard builds don't support.
    (they're engine-generic across UE 5.7 titles).
 4. Copy the `CheatMenu` folder into `ue4ss\Mods\`, then add `CheatMenu : 1` to
    `ue4ss\Mods\mods.txt`.
-5. Launch and load into a level.
+5. Launch and load into the game.
 
 ## About the signature
 
